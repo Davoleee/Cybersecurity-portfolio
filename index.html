@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>David Ogunwale | Cyber security portfolio</title>
+  <meta name="description" content="Projects by David Ogunwale, a Cyber Security student at Bowen University building toward SOC analyst and penetration testing roles.">
+  <meta property="og:title" content="David Ogunwale | Cyber security portfolio">
+  <meta property="og:description" content="SOC investigation, security testing and web projects.">
+  <meta property="og:type" content="website">
+  <meta name="theme-color" content="#081428">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="site-header wrap">
+    <a class="brand" href="#main">David Ogunwale</a>
+    <nav aria-label="Main">
+      <a href="#projects">Projects</a>
+      <a href="#skills">Skills</a>
+      <a href="#background">Background</a>
+      <a class="button small" href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero wrap">
+      <div class="hero-text">
+        <h1>I learn to spot attacks by working through them</h1>
+        <p>I'm a Cyber Security student at Bowen University, Nigeria, building toward SOC analyst and penetration testing roles.</p>
+        <div class="actions">
+          <a class="button" href="#projects">View my projects</a>
+          <a class="button outline" href="https://github.com/Davoleee">GitHub profile</a>
+        </div>
+      </div>
+
+      <figure class="incident">
+        <div class="stages" role="group" aria-label="Stages of the Midnight Crawler incident">
+          <button type="button" data-stage="brute" aria-pressed="true">Brute force</button>
+          <button type="button" data-stage="access" aria-pressed="false">Account compromise</button>
+          <button type="button" data-stage="beacon" aria-pressed="false">C2 beaconing</button>
+        </div>
+        <svg id="trace" viewBox="0 0 600 190" role="img" aria-label="Activity over time: a burst of failed logins, then one successful login, then evenly spaced connections">
+          <path class="axis" d="M0 160H600"/>
+          <g class="signal active" data-stage="brute">
+            <path d="M24 160V104M36 160V78M48 160V112M60 160V56M72 160V88M84 160V42M96 160V70M108 160V50M120 160V94M132 160V38M144 160V66M156 160V82M168 160V46M180 160V74"/>
+          </g>
+          <g class="signal" data-stage="access">
+            <path d="M240 160V28"/>
+            <circle cx="240" cy="28" r="9"/>
+          </g>
+          <g class="signal" data-stage="beacon">
+            <path d="M310 160V100M358 160V100M406 160V100M454 160V100M502 160V100M550 160V100"/>
+          </g>
+          <text x="0" y="184">Time</text>
+        </svg>
+        <div class="explain" aria-live="polite">
+          <h2 id="stage-title">Many failed sign-ins, close together</h2>
+          <p id="stage-text">An analyst looks for repeated failures against one account or from one source, then checks whether any attempt succeeded.</p>
+        </div>
+        <figcaption>A simplified drawing of the attack chain from my <a href="#midnight">Midnight Crawler lab</a>. It is not real log data.</figcaption>
+      </figure>
+    </section>
+
+    <section id="projects" class="light">
+      <div class="wrap section">
+        <h2>Security projects</h2>
+
+        <article id="midnight" class="project">
+          <div>
+            <h3>Midnight Crawler</h3>
+            <p class="kind">Guided SOC investigation lab</p>
+          </div>
+          <div>
+            <p>A guided Microsoft Sentinel session investigating a simulated incident that moved from brute force to account compromise and then command-and-control beaconing.</p>
+            <p>I practised alert triage, log analysis with KQL and mapping activity to MITRE ATT&amp;CK.</p>
+            <ul class="tags" aria-label="Tools and methods"><li>Microsoft Sentinel</li><li>KQL</li><li>MITRE ATT&amp;CK</li></ul>
+          </div>
+        </article>
+
+        <article class="project">
+          <div>
+            <h3>E-commerce security test</h3>
+            <p class="kind">Authorised test for a friend</p>
+          </div>
+          <div>
+            <p>With the owner's permission, I began testing a Next.js store that takes payments through Paystack.</p>
+            <p>When I found the payment integration running in live mode, I paused testing until it could be switched to test keys, so that testing would not touch real transactions.</p>
+            <ul class="tags" aria-label="Technology"><li>Next.js</li><li>Paystack</li><li>Rules of engagement</li></ul>
+          </div>
+        </article>
+
+        <article class="project">
+          <div>
+            <h3>Practice lab</h3>
+            <p class="kind">Self-built testing environment</p>
+          </div>
+          <div>
+            <p>I set up Kali Linux in a Docker container on a Chromebook, configured Burp Suite's certificate in Brave, and connected to TryHackMe over OpenVPN.</p>
+            <p>I checked my Nmap setup against scanme.nmap.org and explored SQLmap on DVWA, a deliberately vulnerable app.</p>
+            <ul class="tags" aria-label="Tools"><li>Kali Linux</li><li>Docker</li><li>Burp Suite</li><li>Nmap</li><li>SQLmap</li></ul>
+          </div>
+        </article>
+
+        <article class="project">
+          <div>
+            <h3>Deloitte cyber simulation</h3>
+            <p class="kind">Forage job simulation</p>
+          </div>
+          <div>
+            <p>I completed Deloitte's cyber security job simulation on Forage.</p>
+          </div>
+        </article>
+
+        <h2 class="subhead">Code and web work</h2>
+        <div class="repos">
+          <article>
+            <h3>Printivo homepage clone</h3>
+            <p>A front-end learning exercise in HTML, CSS and Bootstrap, built during my industrial training. Not affiliated with Printivo.</p>
+            <a href="https://github.com/Davoleee/Live-test">View the Live-test code</a>
+          </article>
+          <article>
+            <h3>2009 tax calculator</h3>
+            <p>A Python program for a COS 201 project that calculates 2009 US federal income tax across four filing statuses.</p>
+            <a href="https://github.com/Davoleee/Tax-calculator">View the tax calculator code</a>
+          </article>
+          <article>
+            <h3>Responsive layout practice</h3>
+            <p>Exercises in HTML and CSS exploring how a page changes across screen widths.</p>
+            <a href="https://github.com/Davoleee/project-chloe">View the layout code</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills" class="wrap section split">
+      <div>
+        <h2>Skills I'm building</h2>
+        <p class="muted">Tools I have used in coursework, labs and training.</p>
+      </div>
+      <dl>
+        <div><dt>Security operations</dt><dd>Microsoft Sentinel, KQL, alert triage, log analysis, MITRE ATT&amp;CK</dd></div>
+        <div><dt>Security testing</dt><dd>Burp Suite, Nmap, SQLmap, Hydra, John the Ripper, Gobuster, SpiderFoot</dd></div>
+        <div><dt>Systems and networks</dt><dd>Linux (Xubuntu, Kali), Docker, OSI and TCP/IP, DNS, ARP spoofing concepts</dd></div>
+        <div><dt>Web and code</dt><dd>HTML, CSS, Bootstrap, introductory JavaScript, Python, Git and GitHub</dd></div>
+      </dl>
+    </section>
+
+    <section id="background" class="light">
+      <div class="wrap section split">
+        <div><h2>Background</h2></div>
+        <div>
+          <article class="entry">
+            <h3>Industrial training (SIWES)</h3>
+            <p class="kind">SQI College of ICT, Ogbomoso. July to September 2026</p>
+            <p>Training in web development, then networking and cyber security. It included running a SpiderFoot reconnaissance scan and observing the setup of a MikroTik point-to-point link.</p>
+          </article>
+          <article class="entry">
+            <h3>Cyber Security student</h3>
+            <p class="kind">Bowen University, Nigeria</p>
+            <p>Coursework includes data protection and privacy, computer architecture, networking, systems analysis and Java programming.</p>
+          </article>
+          <article class="entry">
+            <h3>Certification plan</h3>
+            <p class="kind">Goals, not yet earned</p>
+            <p>SC-200, then Security+, then eJPT or CEH, then OSCP.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="wrap section contact">
+      <h2>Have a role or a question?</h2>
+      <p>Email me about SOC, security testing or internship opportunities.</p>
+      <p><a class="email" href="mailto:techhacksdaily1@gmail.com">techhacksdaily1@gmail.com</a></p>
+      <div class="actions">
+        <button type="button" class="button" id="copy-email">Copy email address</button>
+        <a class="button outline" href="https://github.com/Davoleee">GitHub</a>
+        <a class="button outline" href="https://tryhackme.com/p/jvst.hakimi">TryHackMe</a>
+      </div>
+      <p id="copy-status" role="status"></p>
+    </section>
+  </main>
+
+  <footer class="wrap">
+    <p>David Ogunwale</p>
+    <a href="#main">Back to top</a>
+  </footer>
+</body>
+</html>
